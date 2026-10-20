@@ -1,0 +1,83 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Pot Handles (Left & Right) -->
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M31,58 C25.5,58 25.5,65 31,65" />
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M77,58 C82.5,58 82.5,65 77,65" />
+
+    <!-- Pot / Food Keeper Body (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M34,54 C34,73 42.5,81 54,81 C65.5,81 74,73 74,54 Z" />
+
+    <!-- Pot Rim / Collar (Deep Fresh Green) -->
+    <path
+        android:fillColor="#4A7D53"
+        android:pathData="M31,50 C31,48.2 32.6,47 34.5,47 L73.5,47 C75.4,47 77,48.2 77,50 C77,51.8 75.4,53 73.5,53 L34.5,53 C32.6,53 31,51.8 31,50 Z" />
+
+    <!-- Rising Sprout Stem (Sustainability / Food Saving) -->
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M54,47 L54,30" />
+
+    <!-- Left Leaf (Light Fresh Green) -->
+    <path
+        android:fillColor="#8EC497"
+        android:pathData="M53,42 C45,41 40,33 43,26 C49,26 54,32 53,42 Z" />
+
+    <!-- Right Leaf (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M55,40 C62,38 66,30 63,24 C58,24 54,31 55,40 Z" />
+
+    <!-- Playful Face: Smiling Eyes (Deep Olive) -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M42,59 C43,57.5 45,57.5 46,59" />
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M62,59 C63,57.5 65,57.5 66,59" />
+
+    <!-- Blushing Cheeks (Tomato Coral Soft) -->
+    <path
+        android:fillColor="#F47C68"
+        android:fillAlpha="0.65"
+        android:pathData="M39,63 C39,61.9 39.9,61 41,61 C42.1,61 43,61.9 43,63 C43,64.1 42.1,65 41,65 C39.9,65 39,64.1 39,63 Z" />
+    <path
+        android:fillColor="#F47C68"
+        android:fillAlpha="0.65"
+        android:pathData="M65,63 C65,61.9 65.9,61 67,61 C68.1,61 69,61.9 69,63 C69,64.1 68.1,65 67,65 C65.9,65 65,64.1 65,63 Z" />
+
+    <!-- Warm Heart Sticker on Pot (Sayang / Love) -->
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M54,73 C53.5,73 47,68 47,64 C47,61.5 49,59.8 51.5,59.8 C53,59.8 53.8,60.8 54,61.5 C54.2,60.8 55,59.8 56.5,59.8 C59,59.8 61,61.5 61,64 C61,68 54.5,73 54,73 Z" />
+
+    <!-- Sparkle Sticker Top Right (Butter Yellow) -->
+    <path
+        android:fillColor="#FFD972"
+        android:pathData="M77,29 L78.5,32.5 L82,34 L78.5,35.5 L77,39 L75.5,35.5 L72,34 L75.5,32.5 Z" />
+
+    <!-- Sparkle Sticker Top Left (Butter Yellow) -->
+    <path
+        android:fillColor="#FFD972"
+        android:pathData="M31,34 L32.2,36.5 L35,37.5 L32.2,38.5 L31,41 L29.8,38.5 L27,37.5 L29.8,36.5 Z" />
+
+</vector>

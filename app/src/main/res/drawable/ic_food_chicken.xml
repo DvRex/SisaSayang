@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Bone Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,38 C8,38 7,43 10,45 C12,46 15,44 15,42 L21,34 L17,30 Z" />
+
+    <!-- Chicken Drumstick Body Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M20,32 C15,26 15,17 22,11 C29,5 39,7 43,14 C47,21 44,30 36,35 C29,39 24,37 20,32 Z" />
+
+    <!-- Bone (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M9,36 C7,36 6,40 8,42 C9.5,43.5 12,43 13,41 C14,43 17,42.5 17,40.5 C17,39 16,38 14.5,37.5 L19,30 L16,28 L11,35 C10.5,35 10,36 9,36 Z" />
+
+    <!-- Drumstick Meat Body (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M18,30 C13,24 13,15 20,9 C27,3 37,5 41,12 C45,19 42,28 34,33 C27,37 22,35 18,30 Z" />
+
+    <!-- Golden Roasted Patch (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M23,12 C28,8 35,9 38,15 C41,21 38,27 32,30 C26,33 21,29 20,24 C19,19 20,15 23,12 Z" />
+
+    <!-- Crispy Texture / Grill Strokes -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M25,17 C27,16 29,18 31,17 M27,23 C29,22 32,24 34,23 M23,26 C25,25 27,27 28,26" />
+
+    <!-- Shine / Highlight -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M26,11 C29,9 33,10 34,12 C32,13 28,13 26,14 C25,13 25,12 26,11 Z" />
+
+    <!-- Herb Garnish (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M39,8 C42,7 44,9 43,12 C41,11 39,11 39,8 Z" />
+</vector>

@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Egg White Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M26,10 C36,8 43,15 44,25 C45,35 37,42 27,43 C16,44 7,37 7,27 C7,16 16,11 26,10 Z" />
+    <!-- Egg White Body -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M24,8 C34,6 41,13 42,23 C43,33 35,40 25,41 C14,42 5,35 5,25 C5,14 14,9 24,8 Z" />
+    <!-- Yolk (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M22,17 C28,17 33,22 33,28 C33,34 28,39 22,39 C16,39 11,34 11,28 C11,22 16,17 22,17 Z" />
+    <!-- Yolk Highlight -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M18,21 C20,20 23,20 24,21 C22,23 20,24 18,25 C17,24 17,22 18,21 Z" />
+</vector>

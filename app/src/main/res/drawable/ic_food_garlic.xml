@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Garlic Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M24,12 C28,12 30,16 34,18 C40,21 43,28 41,36 C39,43 32,46 24,46 C16,46 9,43 7,36 C5,28 8,21 14,18 C18,16 20,12 24,12 Z" />
+
+    <!-- Papery Stem (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M21,11 L22,4 L25,4 L25,11 Z" />
+
+    <!-- Main Garlic Bulb (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M23,10 C27,10 29,14 33,16 C39,19 42,26 40,34 C38,41 31,44 23,44 C15,44 8,41 6,34 C4,26 7,19 13,16 C17,14 19,10 23,10 Z" />
+
+    <!-- Left Clove Shading (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M13,16 C8,19 5,26 7,33 C9,39 15,42 20,43 C15,41 12,35 12,28 C12,22 14,17 13,16 Z" />
+
+    <!-- Right Clove Shading (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M33,16 C38,19 41,26 39,33 C37,39 31,42 26,43 C31,41 34,35 34,28 C34,22 32,17 33,16 Z" />
+
+    <!-- Clove Dividing Lines -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M23,10 C20,17 15,24 15,35 C15,39 18,43 23,44" />
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M23,10 C26,17 31,24 31,35 C31,39 28,43 23,44" />
+
+    <!-- Small Root Tufts -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M20,44 L19,47 M23,44 L23,47 M26,44 L27,47" />
+
+    <!-- Cute Shine -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M21,17 C23,15 25,15 26,17 C25,23 23,28 21,31 C20,29 20,22 21,17 Z" />
+</vector>

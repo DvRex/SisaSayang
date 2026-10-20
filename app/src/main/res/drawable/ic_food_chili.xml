@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Chili Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M24,15 C20,15 17,21 17,26 C17,33 22,38 31,43 C33,44 35,43 34,41 C31,34 31,27 31,20 C31,16 27,15 24,15 Z" />
+
+    <!-- Chili Pepper Body (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M23,13 C19,13 15,19 15,24 C15,31 20,36 29,42 C31,43 33,42 32,40 C29,33 29,26 29,18 C29,14 26,13 23,13 Z" />
+
+    <!-- Curved Highlight (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M18,21 C18,26 21,30 25,34 C25,33 23,28 22,23 C21,19 19,18 18,21 Z" />
+
+    <!-- Chili Calyx / Crown (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M17,14 C19,15 21,15 23,16 C25,15 27,15 29,14 C28,17 25,18 23,18 C21,18 18,17 17,14 Z" />
+
+    <!-- Stem (Fresh Green with Deep Olive Outline) -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M23,14 C23,10 26,6 30,7" />
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M23,14 C23,10 26,6 30,7" />
+
+    <!-- Spicy Sparkles (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M35,21 L37,17 L39,21 L43,23 L39,25 L37,29 L35,25 L31,23 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="0.8"
+        android:pathData="M12,28 L13,26 L14,28 L16,29 L14,30 L13,32 L12,30 L10,29 Z" />
+</vector>

@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Tomato Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M25,12 C34,12 43,18 43,29 C43,40 33,45 24,45 C15,45 5,40 5,29 C5,18 15,12 25,12 Z" />
+    <!-- Tomato Body (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M24,10 C33,10 41,16 41,27 C41,38 32,43 23,43 C14,43 5,38 5,27 C5,16 15,10 24,10 Z" />
+    <!-- Tomato Highlight -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M14,19 C18,15 23,15 25,16 C23,18 17,20 14,24 C13,23 13,20 14,19 Z" />
+    <!-- Stem / Leaf (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M24,4 C24,6 23,8 24,10 C21,8 16,9 17,12 C19,12 22,11 24,12 C25,12 28,12 30,12 C31,9 27,8 24,10 C25,8 25,5 24,4 Z" />
+</vector>

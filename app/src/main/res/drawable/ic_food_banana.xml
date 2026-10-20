@@ -1,0 +1,54 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Banana Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,10 C16,9 25,12 33,18 C41,24 44,34 39,41 C36,44 32,44 28,42 C20,38 15,28 10,18 C9,14 9,12 11,10 Z" />
+
+    <!-- Back Banana Body (Warm Yellow Accent) -->
+    <path
+        android:fillColor="#FCE18A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M14,8 C19,7 28,11 35,17 C42,24 44,32 39,39 C37,36 34,26 26,20 C19,14 15,10 14,8 Z" />
+
+    <!-- Front Banana Body (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M9,8 C14,7 23,10 31,16 C39,22 42,32 37,39 C34,42 30,42 26,40 C18,36 13,26 8,16 C7,12 7,10 9,8 Z" />
+
+    <!-- Banana Ridge / Seam Line -->
+    <path
+        android:strokeColor="#F47C68"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M12,12 C18,14 26,20 32,28 C35,33 34,37 32,39" />
+
+    <!-- Banana Peel Highlight (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M13,10 C18,11 25,16 29,22 C27,21 21,17 15,14 Z" />
+
+    <!-- Banana Bottom Tip (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M35,39 C36.5,39.5 37,40.5 36,41 C35,41.5 34,40.5 33.5,39.5 Z" />
+
+    <!-- Banana Top Stem (Fresh Green & Deep Olive) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M9,8 L14,7 L12,4 L7,5 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M7,5 L12,4 L11,3 L6,4 Z" />
+</vector>

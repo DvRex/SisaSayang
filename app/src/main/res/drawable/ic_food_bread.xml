@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Bread Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,18 C11,12 16,8 20,8 C23,8 25,10 26,10 C27,10 29,8 32,8 C36,8 41,12 41,18 C41,20 40,24 41,26 L41,39 C41,43 37,45 33,45 L19,45 C15,45 11,43 11,39 L11,26 C12,24 11,20 11,18 Z" />
+
+    <!-- Bread Crust (Golden Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M9,16 C9,10 14,6 18,6 C21,6 23,8 24,8 C25,8 27,6 30,6 C34,6 39,10 39,16 C39,18 38,22 39,24 L39,37 C39,41 35,43 31,43 L17,43 C13,43 9,41 9,37 L9,24 C10,22 9,18 9,16 Z" />
+
+    <!-- Bread Crumb Interior (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M12,17 C12,13 15,10 18,10 C20,10 22,11 24,11 C26,11 28,10 30,10 C33,10 36,13 36,17 C36,19 35,23 36,25 L36,35 C36,38 34,40 31,40 L17,40 C14,40 12,38 12,35 L12,25 C13,23 12,19 12,17 Z" />
+
+    <!-- Melting Butter Square (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M20,21 L28,21 L28,27 L20,27 Z" />
+
+    <!-- Butter Melt Drops -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M22,27 C22,29 23,30 24,30 C25,30 26,29 26,27 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M27,26 C28,27 29,29 30,28 C30,27 29,26 28,26 Z" />
+
+    <!-- Toast Texture / Grain Spots -->
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M16,21 A0.8,0.8 0 1,1 17.6,21 A0.8,0.8 0 1,1 16,21" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M31,23 A0.8,0.8 0 1,1 32.6,23 A0.8,0.8 0 1,1 31,23" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M18,33 A0.8,0.8 0 1,1 19.6,33 A0.8,0.8 0 1,1 18,33" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M28,34 A0.8,0.8 0 1,1 29.6,34 A0.8,0.8 0 1,1 28,34" />
+</vector>

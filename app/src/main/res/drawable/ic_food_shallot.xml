@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Shallot Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M24,7 C26,11 39,22 39,32 C39,40 32,45 24,45 C16,45 9,40 9,32 C9,22 22,11 24,7 Z" />
+
+    <!-- Green Sprout Tip -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M23,8 C23,4 27,3 28,5 C27,7 25,8 23,8 Z" />
+
+    <!-- Shallot Bulb Main Body (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M22,5 C24,9 37,20 37,30 C37,38 30,43 22,43 C14,43 7,38 7,30 C7,20 20,9 22,5 Z" />
+
+    <!-- Outer Peel Layer (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M22,6 C26,12 36,22 36,31 C36,36 33,40 28,42 C34,40 37,34 37,30 C37,20 24,9 22,6 Z" />
+
+    <!-- Bulb Contour Ribs -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M22,7 C18,15 13,23 13,32 C13,37 17,41 22,43" />
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M22,7 C24,15 29,23 29,32 C29,37 26,41 22,43" />
+
+    <!-- Highlight (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M15,24 C17,19 20,15 22,12 C21,15 19,21 18,27 C16,27 15,26 15,24 Z" />
+
+    <!-- Roots at Base -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M19,43 L17,46 M22,43 L22,47 M25,43 L27,46" />
+</vector>

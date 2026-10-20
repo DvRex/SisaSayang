@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Fish Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M8,26 C12,18 24,14 34,19 L40,12 L38,26 L42,32 L34,29 C24,36 12,34 8,26 Z" />
+
+    <!-- Tail Fin (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M32,24 L42,14 C40,21 40,27 44,32 L34,26 Z" />
+
+    <!-- Dorsal Fin (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M20,17 C22,11 28,11 30,16 Z" />
+
+    <!-- Fish Body (Fresh Green Back) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M6,24 C10,16 22,13 33,18 C35,21 35,27 33,30 C22,35 10,32 6,24 Z" />
+
+    <!-- Fish Belly (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M7,24 C11,27 20,32 32,27 C33,28 32,29 31,30 C22,34 11,31 7,24 Z" />
+
+    <!-- Ventral Fin (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M18,31 L22,36 L24,31 Z" />
+
+    <!-- Gill Line -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,19 C16,22 16,26 14,29" />
+
+    <!-- Eye (Deep Olive & White Highlight) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M9,22 A2,2 0 1,1 13,22 A2,2 0 1,1 9,22" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M10.5,21.5 A1,1 0 1,1 12.5,21.5 A1,1 0 1,1 10.5,21.5" />
+
+    <!-- Scales Texture (Tomato Coral & Butter Yellow) -->
+    <path
+        android:strokeColor="#FFE69A"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M20,21 C21,22.5 21,24.5 20,26 M24,20 C25,21.5 25,23.5 24,25 M28,21 C29,22.5 29,24.5 28,26" />
+</vector>

@@ -1,0 +1,46 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Fridge Body Shadow/Back -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,8 h28 c4.4,0 8,3.6 8,8 v40 c0,2.2 -1.8,4 -4,4 H20 c-2.2,0 -4,-1.8 -4,-4 V16 c0,-4.4 3.6,-8 8,-8 z" />
+    <!-- Fridge Main Body -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M16,6 h28 c4.4,0 8,3.6 8,8 v38 c0,3.3 -2.7,6 -6,6 H18 c-3.3,0 -6,-2.7 -6,-6 V14 c0,-4.4 3.6,-8 8,-8 z" />
+    <!-- Top Door / Freezer -->
+    <path
+        android:fillColor="#E8F4EB"
+        android:pathData="M16,8 h28 c3.3,0 6,2.7 6,6 v10 c0,1.1 -0.9,2 -2,2 H14 c-1.1,0 -2,-0.9 -2,-2 V14 c0,-3.3 2.7,-6 6,-6 z" />
+    <!-- Bottom Door / Chiller -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M14,29 h34 c1.1,0 2,0.9 2,2 v18 c0,3.3 -2.7,6 -6,6 H18 c-3.3,0 -6,-2.7 -6,-6 V31 c0,-1.1 0.9,-2 2,-2 z" />
+    <!-- Freezer Handle -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,14 h3 c0.6,0 1,0.4 1,1 v6 c0,0.6 -0.4,1 -1,1 h-3 c-0.6,0 -1,-0.4 -1,-1 v-6 c0,-0.6 0.4,-1 1,-1 z" />
+    <!-- Chiller Handle -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,33 h3 c0.6,0 1,0.4 1,1 v10 c0,0.6 -0.4,1 -1,1 h-3 c-0.6,0 -1,-0.4 -1,-1 v-10 c0,-0.6 0.4,-1 1,-1 z" />
+    <!-- Cute Sticky Note Sticker (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M33,33 h9 c1.1,0 2,0.9 2,2 v8 c0,1.1 -0.9,2 -2,2 h-9 c-1.1,0 -2,-0.9 -2,-2 v-8 c0,-1.1 0.9,-2 2,-2 z" />
+    <!-- Little Heart/Checkmark on Sticky Note -->
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M36,37 l2,2 l4,-4"
+        android:strokeColor="#F47C68"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Fridge Feet -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,58 h4 v3 c0,0.6 -0.4,1 -1,1 h-2 c-0.6,0 -1,-0.4 -1,-1 v-3 z M40,58 h4 v3 c0,0.6 -0.4,1 -1,1 h-2 c-0.6,0 -1,-0.4 -1,-1 v-3 z" />
+</vector>

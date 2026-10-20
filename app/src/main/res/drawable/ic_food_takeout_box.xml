@@ -1,0 +1,80 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Box Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M8,14 H42 C44,14 45,15 45,17 V37 C45,41 42,44 38,44 H12 C8,44 5,41 5,37 V17 C5,15 6,14 8,14 Z" />
+
+    <!-- Box Outer Body (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M6,12 H40 C42,12 43,13 43,15 V35 C43,39 40,42 36,42 H10 C6,42 3,39 3,35 V15 C3,13 4,12 6,12 Z" />
+
+    <!-- Container Rim / Lip (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M3,12 H43 V15 H3 Z" />
+
+    <!-- Left Snap Latch (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M2,20 H5 V26 H2 Z" />
+
+    <!-- Right Snap Latch (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M41,20 H44 V26 H41 Z" />
+
+    <!-- Inner Bento Tray Compartment (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M7,16 H39 V37 C39,39 37,40 35,40 H11 C9,40 7,39 7,37 Z" />
+
+    <!-- Compartment Divider Line -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M22,16 V40" />
+
+    <!-- Left Compartment: Fluffy Rice & Black Sesame (Butter Yellow / Warm Cream) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M9,22 C9,18 12,18 15,18 C18,18 20,18 20,22 V35 C20,38 18,39 15,39 C12,39 9,38 9,35 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M13,24 A0.8,0.8 0 1,1 14.6,24 A0.8,0.8 0 1,1 13,24" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M16,28 A0.8,0.8 0 1,1 17.6,28 A0.8,0.8 0 1,1 16,28" />
+
+    <!-- Right Top Compartment: Protein Bite / Egg (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M25,19 H36 V26 H25 Z" />
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M22,28 H39" />
+
+    <!-- Right Bottom Compartment: Fresh Greens (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M26,30 C25,32 26,35 28,36 C31,37 34,36 35,34 C36,32 35,30 33,30 C31,29 28,29 26,30 Z" />
+</vector>

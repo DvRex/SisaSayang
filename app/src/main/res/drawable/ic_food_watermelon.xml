@@ -1,0 +1,50 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Watermelon Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M8,20 C14,35 29,45 42,44 L44,39 L12,13 L8,20 Z" />
+
+    <!-- Green Outer Rind (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M6,18 C12,33 27,43 40,42 L42,37 C30,38 17,29 11,15 Z" />
+
+    <!-- White Inner Rind (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M11,15 C17,29 30,38 42,37 L41,33 C30,34 19,26 14,14 Z" />
+
+    <!-- Red/Coral Juicy Flesh (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M14,14 C19,26 30,34 41,33 L41,12 L14,14 Z" />
+
+    <!-- Flesh Highlight (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M39,14 L39,28 C37,29 34,27 33,24 L37,14 Z" />
+
+    <!-- Watermelon Seeds (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M23,20 C24.5,19 26,20 26,21.5 C26,23 24,24 23,23 C22,22 22,21 23,20 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M31,18 C32.5,17 34,18 34,19.5 C34,21 32,22 31,21 C30,20 30,19 31,18 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M30,26 C31.5,25 33,26 33,27.5 C33,29 31,30 30,29 C29,28 29,27 30,26 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M22,27 C23.5,26 25,27 25,28.5 C25,30 23,31 22,30 C21,29 21,28 22,27 Z" />
+</vector>

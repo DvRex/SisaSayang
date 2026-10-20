@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Cheese Wedge Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M9,26 L39,12 L41,15 L41,30 L11,44 Z" />
+
+    <!-- Cheese Front Face (Warm Golden Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M7,24 L39,24 L39,37 L7,37 Z" />
+
+    <!-- Cheese Top Face (Butter Yellow) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M7,24 L25,10 L39,24 Z" />
+
+    <!-- Cheese Back/Side Wedge (Darker Butter Yellow) -->
+    <path
+        android:fillColor="#FCE18A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M25,10 L39,14 L39,24 Z" />
+
+    <!-- Cheese Holes on Top Face -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M20,18 C22,17 24,18 24,20 C24,21 21,21 20,20 C19,19 19,18 20,18 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M29,18 C31,17 32,18 32,19 C32,20 31,21 29,20 C28,19 28,18 29,18 Z" />
+
+    <!-- Cheese Holes on Front Face -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M14,27 C16.5,27 18,29 18,31 C18,33 16.5,34 14,34 C11.5,34 11,32 11,30 C11,28 12,27 14,27 Z" />
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M26,29 C28,29 29.5,30 29.5,32 C29.5,33.5 28,34.5 26,34.5 C24,34.5 23.5,33 23.5,31.5 C23.5,30 24.5,29 26,29 Z" />
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M34,26 C35.5,26 36.5,27 36.5,28 C36.5,29 35.5,30 34,30 C32.5,30 32,29 32,28 C32,27 33,26 34,26 Z" />
+</vector>

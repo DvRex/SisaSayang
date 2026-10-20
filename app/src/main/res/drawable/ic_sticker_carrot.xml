@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Carrot Greens (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M33,6 C30,7 28,11 29,14 C27,11 23,12 25,16 C27,15 30,15 32,16 C34,13 37,11 38,7 C36,5 34,5 33,6 Z" />
+    <!-- Carrot Body Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M31,18 C33,21 32,23 30,26 L17,44 C15,46 12,45 12,43 C12,40 22,20 24,17 C26,14 29,15 31,18 Z" />
+    <!-- Carrot Body (Butter Yellow / Warm Orange accent) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M29,16 C31,19 30,22 28,24 L16,42 C14,44 12,43 12,41 C12,38 21,18 23,15 C25,13 28,14 29,16 Z" />
+    <!-- Stripes / Details -->
+    <path
+        android:strokeColor="#F47C68"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M22,21 L26,23 M19,27 L23,29 M16,34 L19,35" />
+</vector>

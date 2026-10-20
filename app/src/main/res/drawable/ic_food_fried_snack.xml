@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Gorengan Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,18 C15,11 27,9 35,14 C42,19 44,29 39,37 C34,44 21,45 13,39 C7,33 7,24 11,18 Z" />
+
+    <!-- Green Bird's Eye Chili (Cabe Rawit) Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M27,33 C31,31 39,33 43,36 C45,38 43,41 39,42 C34,43 27,39 27,33 Z" />
+
+    <!-- Crispy Gorengan Body (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M9,16 C13,9 25,7 33,12 C40,17 42,27 37,35 C32,42 19,43 11,37 C5,31 5,22 9,16 Z" />
+
+    <!-- Golden Crispy Crust Patches (Warm Cream / Coral Accent) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M12,18 C16,13 24,12 28,14 C23,17 18,19 14,23 C12,21 11,19 12,18 Z" />
+
+    <!-- Shredded Carrot Strips (Tomato Coral) -->
+    <path
+        android:strokeColor="#F47C68"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M16,17 L21,21 M24,14 L28,19 M13,26 L19,27 M22,23 L26,29 M17,32 L22,34 M27,31 L32,32" />
+
+    <!-- Scallion / Herb Bits (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M18,22 H21 V24 H18 Z M29,18 H32 V20 H29 Z M24,28 H27 V30 H24 Z M14,29 H17 V31 H14 Z" />
+
+    <!-- Crispy Texture Dots (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M23,19 A1,1 0 1,1 25,19 A1,1 0 1,1 23,19" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M31,25 A1,1 0 1,1 33,25 A1,1 0 1,1 31,25" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M19,30 A1,1 0 1,1 21,30 A1,1 0 1,1 19,30" />
+
+    <!-- Fresh Cabe Rawit Hijau Body (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M25,32 C29,29 38,32 42,35 C44,36.5 42,39.5 38,40 C33,40.5 26,37.5 25,32 Z" />
+
+    <!-- Cabe Rawit Stem (Deep Olive) -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M25,32 C23,30 21,31 20,30" />
+</vector>

@@ -1,0 +1,71 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer soft badge background -->
+    <path
+        android:fillColor="#E8F4EB"
+        android:pathData="M60,8 C88.7,8 112,31.3 112,60 C112,88.7 88.7,112 60,112 C31.3,112 8,88.7 8,60 C8,31.3 31.3,8 60,8 Z" />
+
+    <!-- Delicate badge outline -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M60,10 C87.6,10 110,32.4 110,60 C110,87.6 87.6,110 60,110 C32.4,110 10,87.6 10,60 C10,32.4 32.4,10 60,10 Z" />
+
+    <!-- Inner bowl / cooking pot body -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M32,60 C32,77 44.5,91 60,91 C75.5,91 88,77 88,60 L32,60 Z" />
+
+    <!-- Pot rim -->
+    <path
+        android:fillColor="#4A7D53"
+        android:pathData="M28,55 C28,53.3 29.3,52 31,52 L89,52 C90.7,52 92,53.3 92,55 C92,56.7 90.7,58 89,58 L31,58 C29.3,58 28,56.7 28,55 Z" />
+
+    <!-- Pot handles -->
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M28,62 C22,62 22,70 28,70" />
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M92,62 C98,62 98,70 92,70" />
+
+    <!-- Fresh plant sprout rising from pot (Symbol of saving food / life) -->
+    <!-- Left Leaf -->
+    <path
+        android:fillColor="#8EC497"
+        android:pathData="M59,48 C50,47 44,38 47,30 C54,30 60,37 59,48 Z" />
+    <!-- Right Leaf -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M61,46 C69,44 74,35 70,28 C64,28 59,36 61,46 Z" />
+    <!-- Stem -->
+    <path
+        android:strokeColor="#4A7D53"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M60,52 C60,45 60,38 60,32" />
+
+    <!-- Warm heart / love sticker accent (Sayang) -->
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M60,78 C59,78 48,71 48,65 C48,61.7 50.7,59 54,59 C56.5,59 58.7,60.5 60,62 C61.3,60.5 63.5,59 66,59 C69.3,59 72,61.7 72,65 C72,71 61,78 60,78 Z" />
+
+    <!-- Playful Sparkle / Star top right (Butter Yellow) -->
+    <path
+        android:fillColor="#FFD972"
+        android:pathData="M88,32 L90,26 L96,24 L90,22 L88,16 L86,22 L80,24 L86,26 Z" />
+
+    <!-- Playful Sparkle top left small -->
+    <path
+        android:fillColor="#FFD972"
+        android:pathData="M30,38 L31.5,33.5 L36,32 L31.5,30.5 L30,26 L28.5,30.5 L24,32 L28.5,33.5 Z" />
+</vector>

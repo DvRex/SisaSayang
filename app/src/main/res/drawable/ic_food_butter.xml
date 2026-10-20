@@ -1,0 +1,57 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Butter Dish Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M7,34 C7,31 14,29 24,29 C34,29 41,31 41,34 L41,38 C41,41 34,43 24,43 C14,43 7,41 7,38 Z" />
+
+    <!-- Butter Block Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M14,18 L34,14 L38,20 L38,32 L16,35 Z" />
+
+    <!-- Butter Dish Base (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M5,32 C5,29 13,27 23,27 C33,27 41,29 41,32 L41,36 C41,39 33,41 23,41 C13,41 5,39 5,36 Z" />
+
+    <!-- Dish Rim Accent (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M5,32 C5,30 13,28 23,28 C33,28 41,30 41,32 C41,34 33,36 23,36 C13,36 5,34 5,32 Z" />
+
+    <!-- Butter Main Block (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M12,19 L28,13 L38,19 L38,31 L20,33 L12,27 Z" />
+
+    <!-- Butter Top Face (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M12,19 L28,13 L38,19 L21,24 Z" />
+
+    <!-- Front Face Center Division Line -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M21,24 L20,33" />
+
+    <!-- Cute Curled Butter Shaving / Slice (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M22,12 C25,10 29,11 29,14 C29,16 26,17 24,16 C23,15.5 24,14 26,14 Z" />
+</vector>

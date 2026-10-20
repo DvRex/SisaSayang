@@ -1,0 +1,77 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Noodle Bowl Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M9,24 C9,35 17,44 26,44 C35,44 43,35 43,24 Z" />
+
+    <!-- Steam (Fresh Green) -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,9 C17,6 19,4 18,2 M26,8 C25,5 27,3 26,1 M34,9 C33,6 35,4 34,2" />
+
+    <!-- Chopsticks (Butter Yellow with Deep Olive outline) -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M8,17 L42,13" />
+    <path
+        android:strokeColor="#FFE69A"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M8,17 L42,13" />
+
+    <!-- Swirly Noodles Mound (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M10,23 C9,17 15,13 24,13 C33,13 39,17 38,23 Z" />
+
+    <!-- Noodle Strands / Squiggles -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,18 C16,16 18,20 20,17 C22,15 24,19 26,16 C28,14 30,18 32,16 M17,21 C19,19 21,22 23,20 C25,18 27,21 29,19" />
+
+    <!-- Egg Halve Topping (Warm White & Butter Yellow) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M27,15 C29,13 33,14 33,17 C33,20 29,21 27,19 C26,18 26,16 27,15 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M28.5,16 C29.5,15 31.5,15.5 31.5,17 C31.5,18.5 29.5,19 28.5,18 C28,17.5 28,16.5 28.5,16 Z" />
+
+    <!-- Scallion Bits (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M15,15 H18 V17 H15 Z M22,14 H25 V16 H22 Z M18,19 H21 V21 H18 Z" />
+
+    <!-- Bowl Body (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M7,22 C7,33 15,42 24,42 C33,42 41,33 41,22 H7 Z" />
+
+    <!-- Bowl Rim Accent Band (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M7,22 H41 V25 H7 Z" />
+
+    <!-- Bowl Foot / Base -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,41 H30 V44 H18 Z" />
+</vector>

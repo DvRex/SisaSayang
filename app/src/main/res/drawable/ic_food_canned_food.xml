@@ -1,0 +1,49 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Can Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M13,14 C13,10 20,8 26,8 C32,8 39,10 39,14 L39,36 C39,40 32,42 26,42 C20,42 13,40 13,36 Z" />
+
+    <!-- Can Outer Body (Tin Metal Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M11,12 C11,8 18,6 24,6 C30,6 37,8 37,12 L37,34 C37,38 30,40 24,40 C18,40 11,38 11,34 Z" />
+
+    <!-- Can Lid Rim (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M11,12 C11,8.5 17,6 24,6 C31,6 37,8.5 37,12 C37,15.5 31,18 24,18 C17,18 11,15.5 11,12 Z" />
+
+    <!-- Pull-Tab Ring on Lid (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M22,10 C22,9 23,8 24,8 C25,8 26,9 26,10 L26,13 C26,14 25,15 24,15 C23,15 22,14 22,13 Z M23,11 C23,12 23.5,13 24,13 C24.5,13 25,12 25,11 C25,10 24.5,9.5 24,9.5 C23.5,9.5 23,10 23,11 Z" />
+
+    <!-- Can Label Wrap (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:pathData="M11,17 H37 V32 H11 Z" />
+
+    <!-- Sardine / Fish Icon on Label (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M17,25 C19,22 25,22 29,24 L32,22 L31,27 L29,26 C25,28 19,28 17,25 Z" />
+
+    <!-- Can Metallic Shine Lines (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M14,17 H16 V32 H14 Z" />
+</vector>

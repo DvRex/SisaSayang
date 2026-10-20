@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Green Beans Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,10 C16,9 31,16 38,24 C44,31 42,39 37,42 C32,45 27,43 20,36 C13,29 8,17 11,10 Z" />
+
+    <!-- Pod 1 (Back Pod) -->
+    <path
+        android:fillColor="#5C9365"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M12,8 C17,8 30,17 38,25 C43,30 42,37 38,40 C35,42 32,41 27,35 C20,27 12,17 10,10 Z" />
+
+    <!-- Pod 2 (Front Pod, Fresh Green with Bulges) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M9,8 C14,7 26,13 33,20 C36,23 38,28 36,33 C34,38 29,40 25,38 C18,33 11,23 7,14 C6,10 7,8 9,8 Z" />
+
+    <!-- Seed Bulges on Front Pod (Butter Yellow highlights) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M13,11 C15,10 18,12 18,14 C17,16 14,15 13,13 C12,12 12,11 13,11 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M21,17 C23,16 26,18 26,20 C25,22 22,21 21,19 C20,18 20,17 21,17 Z" />
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M28,25 C30,24 33,26 33,28 C32,30 29,29 28,27 C27,26 27,25 28,25 Z" />
+
+    <!-- Stem Tips (Deep Olive) -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M8,7 L11,5 L12,8 L9,10 Z" />
+
+    <!-- Cute Ribbon / Kitchen String (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M15,17 C14,14 11,15 12,18 C13,21 17,21 18,19 C19,22 22,21 21,18 C20,15 17,15 15,17 Z" />
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M16,19 L13,24 M17,19 L19,25" />
+</vector>

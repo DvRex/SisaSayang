@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Wok Handle Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M34,16 L44,6 C45,5 47,7 46,8 L36,18 Z" />
+
+    <!-- Wok Pan Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M8,22 C8,33 16,42 25,42 C34,42 41,33 41,22 Z" />
+
+    <!-- Wooden Pan Handle (Butter Yellow with Deep Olive outline) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M32,15 L43,4 C44.5,2.5 47,5 45.5,6.5 L34.5,17.5 Z" />
+
+    <!-- Wok Pan Body (Fresh Green Dark) -->
+    <path
+        android:fillColor="#4A7D53"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M6,20 C6,31 14,40 23,40 C32,40 39,31 39,20 Z" />
+
+    <!-- Inside Wok Surface (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M6,20 C6,16 13,13 22.5,13 C32,13 39,16 39,20 C39,24 32,27 22.5,27 C13,27 6,24 6,20 Z" />
+
+    <!-- Stir-Fry Greens (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M11,18 C13,16 17,17 17,19 C15,22 12,21 11,18 Z M22,15 C24,14 28,15 27,18 C25,19 22,18 22,15 Z M15,21 C17,19 21,21 19,24 C17,25 14,23 15,21 Z" />
+
+    <!-- Sliced Red Chili (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:pathData="M27,19 C29,18 32,19 33,21 C31,23 28,21 27,19 Z" />
+
+    <!-- Tofu / Garlic Chunks (Warm White) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="0.8"
+        android:pathData="M19,17 H23 V21 H19 Z M26,21 H30 V25 H26 Z" />
+
+    <!-- Sizzle & Steam Swirls (Fresh Green) -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,10 C13,7 15,5 14,3 M21,8 C20,5 22,3 21,1 M28,10 C27,7 29,5 28,3" />
+</vector>

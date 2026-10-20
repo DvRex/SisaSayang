@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Orange Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M24,14 C33,14 42,20 42,30 C42,40 33,45 24,45 C15,45 6,40 6,30 C6,20 15,14 24,14 Z" />
+
+    <!-- Citrus Leaf (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M24,11 C28,6 34,7 36,11 C31,14 26,13 24,11 Z" />
+
+    <!-- Stem (Deep Olive) -->
+    <path
+        android:strokeColor="#293D32"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M23,13 L23,8" />
+
+    <!-- Main Orange Body (Golden Coral / Rich Citrus Orange) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M23,12 C32,12 40,18 40,28 C40,38 32,43 23,43 C14,43 6,38 6,28 C6,18 14,12 23,12 Z" />
+
+    <!-- Golden Citrus Face (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M20,13 C28,13 36,18 36,27 C36,36 29,41 21,41 C14,41 8,36 8,28 C8,20 13,13 20,13 Z" />
+
+    <!-- Citrus Skin Texture Pores / Dots -->
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M16,19 A0.9,0.9 0 1,1 17.8,19 A0.9,0.9 0 1,1 16,19" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M24,18 A0.9,0.9 0 1,1 25.8,18 A0.9,0.9 0 1,1 24,18" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M31,23 A0.9,0.9 0 1,1 32.8,23 A0.9,0.9 0 1,1 31,23" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M14,29 A0.9,0.9 0 1,1 15.8,29 A0.9,0.9 0 1,1 14,29" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M21,34 A0.9,0.9 0 1,1 22.8,34 A0.9,0.9 0 1,1 21,34" />
+    <path
+        android:fillColor="#F47C68"
+        android:pathData="M29,32 A0.9,0.9 0 1,1 30.8,32 A0.9,0.9 0 1,1 29,32" />
+
+    <!-- Juicy Highlight (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M12,20 C15,16 19,16 20,18 C18,19 14,21 12,24 C11,23 11,21 12,20 Z" />
+</vector>

@@ -1,0 +1,52 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Oil Bottle Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M22,6 H28 V12 L35,17 C37,19 38,22 38,25 V40 C38,44 34,46 30,46 H20 C16,46 12,44 12,40 V25 C12,22 13,19 15,17 L22,12 Z" />
+
+    <!-- Bottle Cap (Tomato Coral) -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M20,4 H28 V9 H20 Z" />
+
+    <!-- Bottle Main Body (Clear / Warm White Outline) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M20,9 H28 V12 L35,17 C37,18.5 38,21 38,24 V39 C38,42.5 35,44 31,44 H17 C13,44 10,42.5 10,39 V24 C10,21 11,18.5 13,17 L20,12 Z" />
+
+    <!-- Golden Oil Level Fill (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1"
+        android:strokeLineJoin="round"
+        android:pathData="M11,23 C15,22 21,24 25,23 C29,22 34,23 37,23 V39 C37,42 34,43 31,43 H17 C14,43 11,42 11,39 Z" />
+
+    <!-- Bottle Label Badge (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round"
+        android:pathData="M16,27 H32 V36 H16 Z" />
+
+    <!-- Oil Drop Icon on Label (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M24,29 C24,29 27,32 27,33.5 C27,34.8 25.7,35.5 24,35.5 C22.3,35.5 21,34.8 21,33.5 C21,32 24,29 24,29 Z" />
+
+    <!-- Glass Bottle Reflection / Shine (Warm Cream) -->
+    <path
+        android:fillColor="#FFF9EF"
+        android:pathData="M13,24 H15 V38 H13 Z" />
+</vector>

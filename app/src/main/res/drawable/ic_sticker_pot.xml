@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Pan Handle Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M38,15 L45,8 C46,7 48,9 47,10 L40,17 Z" />
+    <!-- Pan Bowl Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M11,18 h24 c0,10 -5,19 -12,19 c-7,0 -12,-9 -12,-19 z" />
+    <!-- Pan Bowl Body (Fresh Green Dark / Deep Olive) -->
+    <path
+        android:fillColor="#4A7D53"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M9,16 h24 c0,10 -5,18 -12,18 c-7,0 -12,-8 -12,-18 z" />
+    <!-- Inside Pan (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:pathData="M9,16 c0,-3 5,-5 12,-5 c7,0 12,2 12,5 c0,3 -5,5 -12,5 c-7,0 -12,-2 -12,-5 z" />
+    <!-- Pan Handle -->
+    <path
+        android:fillColor="#F47C68"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.2"
+        android:pathData="M31,16 L43,6 C44,5 46,7 45,8 L33,18 Z" />
+    <!-- Steam / Warmth Lines (Fresh Green) -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M17,6 C16,4 18,3 17,1 M23,7 C22,5 24,4 23,2" />
+</vector>

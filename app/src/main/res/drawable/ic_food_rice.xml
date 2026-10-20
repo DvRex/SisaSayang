@@ -1,0 +1,58 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Bowl Shadow -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M9,26 C9,36 17,43 26,43 C35,43 43,36 43,26 Z" />
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M19,41 H29 V45 H19 Z" />
+
+    <!-- Steam Swirls (Fresh Green) -->
+    <path
+        android:strokeColor="#6EAA78"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M18,9 C17,6 19,4 18,2 M24,10 C23,7 25,5 24,3 M30,9 C29,6 31,4 30,2" />
+
+    <!-- Rice Dome (Fluffy Warm White Mound) -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M8,25 C7,17 14,11 24,11 C34,11 41,17 40,25 Z" />
+
+    <!-- Rice Grains / Fluff Texture -->
+    <path
+        android:strokeColor="#FFE69A"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M15,18 C17,17 18,18 19,17 M23,15 C24,14 26,14 27,15 M30,17 C32,16 33,17 34,18 M19,21 C21,20 22,21 23,20 M26,20 C27,21 29,20 30,21" />
+
+    <!-- Ceramic Bowl Body (Butter Yellow) -->
+    <path
+        android:fillColor="#FFE69A"
+        android:strokeColor="#293D32"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round"
+        android:pathData="M7,24 C7,35 15,41 24,41 C33,41 41,35 41,24 H7 Z" />
+
+    <!-- Bowl Rim Stripe (Fresh Green) -->
+    <path
+        android:fillColor="#6EAA78"
+        android:pathData="M7,24 H41 V27 H7 Z" />
+
+    <!-- Bowl Foot / Ring Base -->
+    <path
+        android:fillColor="#293D32"
+        android:pathData="M18,40 H30 V43 H18 Z" />
+
+    <!-- Bowl Highlight Reflection -->
+    <path
+        android:fillColor="#FFFDF8"
+        android:pathData="M11,29 C11,35 15,38 18,39 C16,37 13,34 13,29 Z" />
+</vector>
